@@ -9,10 +9,10 @@
     "BRAINSTORM_PROTOCOL.md": "25f96e438e68d3f32f63f123aef9f95fdd69f583aee14059d5bebfe68cf7e981",
     "CHANGELOG.md": "4c0d24cf4cb834bb73bb1c6506cf359d4b81af0e30276867cc910b6ae8a86abf",
     "COMMAND_MANUAL.md": "4831d4fdb5238dee33820fc3bafb9b90d43fb2ade3f97be998d120f2890b1305",
-    "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
+    "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
     "NOW.md": "05bdc8b6faee09b8f13c9cb1f97388d3e061bd47b330651934a09ffcee367184",
-    "README.en.md": "a1c1150d3c026e7476fd73d5fa3c34385cd811b2f94b470820ac38e31d9ed70c",
-    "README.md": "0316e19bcb3430afa0c7c60864b9bce6ddaf0d5ddbd9eb8e670799ff307caa72",
+    "README.en.md": "5789c8fbb70eef09cc3b8350325d4ce94c0bb137b63c78eba1555220e04389e8",
+    "README.md": "c1d0b5c7d825dc92bfeb67487e511caf27c5396acc0eed79d07e22084633c488",
     "VALIDATION.md": "41c600326e6b29f60da6bed967f0565fe85ea19832a2a25c600b6f7ebec19372",
     "_release.json": "d2f80683b3691a1df4c76a7ec9a4a11fe95b9ff32ac6ff708a7b7b92f831a8c8",
     "adapters/README.md": "f33bcddc4895703beed263f894f595982e07d4f8dcbe61743320415bca8ca06b",
@@ -80,7 +80,7 @@
     "methods/synthesis/disney-strategy.md": "5895110679dc3b278b5251b82882accf8206b13816cfc0fffe8de73a6bb0a589",
     "methods/synthesis/kj-affinity.md": "d789a015b18669cb5dbe52ff59c5bcb141fc3bc6ba3f30738967fc85529c2770",
     "methods/synthesis/puzzle-dependency-graph.md": "5eb70d523d422202a120f50bfb497b0b0201aec7ce922e5b429497af6d6fbd54",
-    "module.json": "f78d43ee2329af86ecbdaa2e97a921a18545abfc0f73c81c4c1979137400da62",
+    "module.json": "63e40137e78f59a9a9e172baaad3cb52bf41a78d2fb0d2a4df2f6b26c0242adc",
     "perspectives/README.md": "c29cc625563aa2189aba58213c4d69bd602ee705eaa91fb2dedbc05588763b44",
     "perspectives/catalog.json": "04afa04ae7b63576b7427c5ece78aaff9ac4d66a7b87d40adc09ee0e11682ec6",
     "perspectives/core/accessibility-inclusion.md": "7c979df2abff85f93208e0c7a54518f535a8c9c87fec6697957df1190be6bc1f",
@@ -174,5 +174,5 @@
   },
   "id": "brainstorm",
   "schema_version": 1,
-  "version": "2.3.0"
+  "version": "2.3.1"
 }

@@ -1,5 +1,7 @@
 # Brainstorm
 
+Original work by ZhongTyler is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and other defined parties. Independent users may choose their tools for their own non-Anthropic purposes. Third-party material and earlier versions retain their respective terms.
+
 <!-- release:2.3.0 -->
 Adds CCST challenge design, puzzle dependency graphs, six game perspectives and four reuse recipes with synthetic cases. Twenty-one ready methods and eighteen ready cards (six generic, twelve game-specific) remain optional and task-driven; no measured real-user benefit is claimed.
 [Release and recovery](docs/releases/2.3.0.md)
